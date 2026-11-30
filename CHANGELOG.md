@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 0.2.0
+
+- Nuevo panel **Mantenimiento del sistema**: mide y limpia archivos temporales, papelera y cachés de desarrollo (npm, pnpm, Yarn, pip, uv, NuGet y Cargo), con selección múltiple, «Seleccionar todo» y «Limpiar seleccionados».
+- Clic en un elemento de mantenimiento para abrir su carpeta antes de limpiarla.
+- Accesos a las herramientas de Windows: Liberador de espacio, Sensor de almacenamiento, Optimizar unidades, Administración de discos y apps de inicio.
+- Nuevos colores por defecto: aureola blanca y fondo Grafito; los botones e interruptores pasan del azul a blanco.
+
 ## 0.1.1
 
 - El instalador incluye todo lo necesario: ya no hace falta instalar Node.js aparte.

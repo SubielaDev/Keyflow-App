@@ -16,9 +16,9 @@ Los cambios se aplican y se guardan al momento; no hay botón de guardar. Cada s
 | Ajuste | Opciones | Por defecto |
 |---|---|---|
 | **Estilo** | *Clásico*: esquinas cuadradas, al estilo de otros lanzadores de escritorio. *Redondeado*: barra y botones en forma de píldora. | Clásico |
-| **Aureola** | El borde de color que rodea la barra de búsqueda mientras escribes: degradado de KeyFlow App, cian, azul, violeta, rosa, rojo, naranja, verde, blanco o sin aureola. | Degradado |
+| **Aureola** | El borde de color que rodea la barra de búsqueda mientras escribes: degradado de KeyFlow App, cian, azul, violeta, rosa, rojo, naranja, verde, blanco o sin aureola. | Blanco |
 | **Transparencia** | De 0 % (opaco) a 70 %: cuanto más alta, más se ve el escritorio a través de la ventana. | 8 % |
-| **Color de fondo** | Siete colores oscuros predefinidos o un código hexadecimal (`#RRGGBB`). | Carbón (`#0B0B0F`) |
+| **Color de fondo** | Siete colores oscuros predefinidos o un código hexadecimal (`#RRGGBB`). | Grafito (`#1A1B20`) |
 | **Tono, Saturación, Brillo** | Ajuste fino del color de fondo. El brillo llega como máximo al 40 % para que el texto blanco siga leyéndose. | — |
 
 ## General

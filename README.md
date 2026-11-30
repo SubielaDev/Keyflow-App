@@ -24,7 +24,7 @@
 
 ## Instalación
 
-1. Descarga `KeyFlow-App_0.1.1_x64-setup.exe` desde [Releases](../../releases/latest).
+1. Descarga `KeyFlow-App_0.2.0_x64-setup.exe` desde [Releases](../../releases/latest).
 2. Ejecútalo y sigue el asistente.
 3. Pulsa **Alt + Espacio** para abrir KeyFlow App.
 
@@ -89,6 +89,12 @@ Un cuentagotas para elegir cualquier píxel de la pantalla. El color se copia en
 - **Temporizador** con duraciones rápidas (1 min, 5 min, 25 min…).
 - Cuatro sonidos tranquilos (cuenco, marimba, gotas, amanecer), con posposición de 5 minutos.
 
+### 🧹 Mantenimiento del sistema
+- Mide cuánto espacio puedes liberar: archivos temporales, papelera y cachés de desarrollo (npm, pnpm, Yarn, pip, uv, NuGet y Cargo).
+- Limpia elemento a elemento o marca varios y pulsa **Limpiar seleccionados**. Nada se borra sin confirmarlo.
+- Haz clic en una fila para abrir su carpeta y ver qué se va a borrar.
+- Accesos directos a las herramientas de Windows: Liberador de espacio, Sensor de almacenamiento, Optimizar unidades, Administración de discos y apps de inicio.
+
 ---
 
 ## Ajustes
@@ -97,7 +103,7 @@ Un cuentagotas para elegir cualquier píxel de la pantalla. El color se copia en
 
 | Sección | Opciones |
 |---|---|
-| **Apariencia** | Estilo *Clásico* o *Redondeado* · color de la aureola de la barra (degradado, colores o ninguna) · transparencia · color de fondo con tono, saturación y brillo |
+| **Apariencia** | Estilo *Clásico* o *Redondeado* · color de la aureola de la barra (blanca por defecto, degradado, colores o ninguna) · transparencia · color de fondo (Grafito por defecto) con tono, saturación y brillo |
 | **General** | Atajo para abrir KeyFlow App · iniciar con Windows · ocultar al hacer clic fuera · recordar la última búsqueda |
 | **Búsqueda** | Mostrar apps recientes · búsqueda web con Tab · divisa local |
 | **Portapapeles** | Guardar historial · máximo de elementos (25–500) |

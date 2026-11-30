@@ -12,6 +12,7 @@ KeyFlow App es una barra de búsqueda que aparece encima de cualquier ventana. S
 - [Selector de color](#selector-de-color)
 - [Cronómetro](#cronómetro)
 - [Alarmas y temporizador](#alarmas-y-temporizador)
+- [Mantenimiento del sistema](#mantenimiento-del-sistema)
 - [Comandos de KeyFlow App](#comandos-de-keyflow-app)
 - [Atajos de teclado](#atajos-de-teclado)
 
@@ -140,6 +141,23 @@ Busca **alarmas** o **temporizador**.
 - Cuando suena, KeyFlow App aparece en pantalla con **Detener** y **Posponer 5 min**. Si nadie la para, deja de sonar sola a los 5 minutos.
 - Las alarmas funcionan aunque la ventana de KeyFlow App esté cerrada, siempre que KeyFlow App siga en marcha (icono en la bandeja).
 
+## Mantenimiento del sistema
+
+Busca **mantenimiento** y abre *Mantenimiento del sistema*. KeyFlow App mide lo que puedes liberar sin borrar nada; arriba verás el total («Puedes liberar 7,5 GB») y el botón **Analizar de nuevo**.
+
+| Elemento | Qué limpia |
+|---|---|
+| **Archivos temporales** | Tu carpeta de temporales, solo lo que lleva más de un día sin usarse (lo reciente puede estar en uso). |
+| **Papelera de reciclaje** | La vacía. Lo que haya dentro se pierde para siempre. |
+| **Cachés de desarrollo** | npm, pnpm, Yarn, pip, uv, NuGet y Cargo, solo las que tengas. Se limpian con el comando oficial de cada herramienta, que vuelve a descargar lo que necesite. |
+
+- **Limpiar uno:** pulsa su botón (**Limpiar** o **Vaciar**) y otra vez para confirmar.
+- **Limpiar varios:** marca sus casillas (o **Seleccionar todo**) y pulsa **Limpiar seleccionados**; se limpian uno detrás de otro. **Deseleccionar** quita todas las marcas.
+- **Ver qué se va a borrar:** haz clic en la fila y se abre su carpeta en el Explorador (en la papelera, la propia papelera).
+- Al terminar, cada fila indica cuánto se ha liberado.
+
+Abajo hay accesos a las **herramientas de Windows** para lo que conviene hacer con ellas: Liberador de espacio (archivos de sistema y de Windows Update), Sensor de almacenamiento, Optimizar unidades, Administración de discos (particiones, pide permisos) y Apps de inicio.
+
 ## Comandos de KeyFlow App
 
 Además de lo anterior, puedes buscar estos comandos:
@@ -147,6 +165,7 @@ Además de lo anterior, puedes buscar estos comandos:
 | Comando | Qué hace |
 |---|---|
 | Ajustes de KeyFlow App | Abre los [ajustes](ajustes.md) (también con `Ctrl + ,` o el engranaje de abajo a la derecha). |
+| Mantenimiento del sistema | Abre el panel de [mantenimiento](#mantenimiento-del-sistema). |
 | Recargar aplicaciones | Vuelve a leer las apps del menú Inicio. |
 | Salir de KeyFlow App | Cierra KeyFlow App por completo. |
 
